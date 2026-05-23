@@ -1,16 +1,18 @@
-## Hi there 👋
+# Lars Sonke
 
-<!--
-**LarsSonke/LarsSonke** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Software Engineering Student  
+🚀 Backend Developer  
+🤖 AI & Automation Enthusiast  
 
-Here are some ideas to get you started:
+### Currently Working On
+- AI-powered applications
+- Machine Learning & Data Science
+- Backend APIs and Web Services
+- Personal software projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech Stack
+PHP • Python • Go • TypeScript • JavaScript • SQL  
+Docker • Git • Linux • NGINX • MariaDB • and many more!
+
+### Contact
+💼 LinkedIn: linkedin.com/in/lars-sonke
